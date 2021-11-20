@@ -1,0 +1,2 @@
+Welcome to the [Tig Mig Welder](https://tigmigwelder.com/) wiki!
+MIG or Metal Insert Gas welder machine is widely used for thick and large materials. It uses a consumable wire, which acts as the filler material and electrode as well. Unlike TIG welding machines, MIG welding is much easier, faster, and affordable. MIG welding machines have been used widely by welding experts throughout the world.
